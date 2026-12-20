@@ -117,7 +117,7 @@
           var chunkParts = [];
           for (var chunkIndex = 0; chunkIndex < 5; chunkIndex++) {
             var chunkName = "1133.data.part" + String(chunkIndex).padStart(3, "0");
-            var chunkUrl = "https://github.com/anjar-collab/petualangan-koin/releases/download/v1/" + chunkName;
+            var chunkUrl = buildUrl + "/DataChunks/" + chunkName;
             var chunkResponse = await fetch(chunkUrl);
             if (!chunkResponse.ok) {
               throw new Error("Unable to download game data chunk " + chunkIndex);
